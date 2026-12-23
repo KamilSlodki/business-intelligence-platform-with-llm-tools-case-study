@@ -1,6 +1,6 @@
 # Business Intelligence Platform with LLM Conversational Layer — Case Study
 
-**Engineered by [Kamil Slodki](https://www.linkedin.com/in/kamilslodki/)** · Valencia, España · Remote-first
+**Engineered by [Kamil Slodki](https://www.linkedin.com/in/kamil-adrian-slodki/)** · Valencia, España · Remote-first
 
 **Plataforma de business intelligence multi-fuente para operador B2B con consumo dual de datos: (1) **dashboard analytics interactivo** sobre warehouse operativo unificado con visualizaciones drill-down + KPIs cross-source + filtros multi-dimensión + masking de PII inline + auditoría append-only de queries; (2) **agente conversacional LLM con tools tipadas vía WhatsApp** que permite a stakeholders no técnicos preguntar a la BD en lenguaje natural ("quién facturó más este mes" · "qué unidades operativas registraron menos actividad" · "datos de cliente X") con catálogo cerrado de tools Pydantic schema-validated, BD aislada read-only con statement timeout, anti-hallucination via tool dedicada para agregados, y fallback gracioso entre modelos LLM por tier de coste. Stack: FastAPI 0.115 + SQLAlchemy 2.0 + Alembic + Pydantic v2 + Postgres 15 + Next.js 15 + TypeScript strict + Tailwind + shadcn/ui + Apache ECharts + AG Grid + MapLibre + commercial-grade LLM (catálogo cerrado, sin SQL libre) + low-code workflow orchestrator self-hosted para WhatsApp + audit log append-only con triggers. Disciplina institucional: 11 ADRs versionadas + threat model con vectores reales identificados + 6 docs de seguridad (POLICY · PII · SECRETS · RETENTION · BREACH · THREAT_MODEL) + Stage-Gate Pre-dev/Post-dev protocol + tests de regresión SQL semántica contra schema dumped en CI + masking PII en logs y queries + autorización app-level con allowlist + statement_timeout 5-10s para proteger BD productiva + pool size acotado + workflows aislados en stacks Docker separados.**
 
@@ -554,7 +554,7 @@ Protocolo de documentación detallado (arc42 + C4 + ADR + runbooks + postmortems
 **Kamil Slodki** — Valencia, España
 
 - Email: `solutions.satdata@gmail.com`
-- LinkedIn: [Kamil Slodki](https://www.linkedin.com/in/kamilslodki/)
+- LinkedIn: [Kamil Slodki](https://www.linkedin.com/in/kamil-adrian-slodki/)
 - Portfolio: [satdata-portfolio](https://github.com/KamilSlodki/satdata-portfolio)
 
 Disponible para **founding / staff AI roles** (remote · full-time + equity) y **B2B consulting / fractional CTO engagements** (retainer · day-rate · proyectos cerrados). Para consultas técnicas concretas, briefings de proyecto o detalles de compensación, escribir directamente al email comercial.
